@@ -1,0 +1,34 @@
+:root {
+    --odin-blue: #002147;
+    --odin-black: #3b3c36;
+    --odin-yellow: 
+}
+/* body {
+    background-color: cyan;
+} */
+
+nav {
+    background-image: linear-gradient(315deg, var(--odin-blue) 0%, var(--odin-black) 74%);
+    padding: 0rem 1rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: right;
+}
+
+nav>a {
+    text-decoration: none;
+    color: white;
+    padding: 1rem 1rem;
+}
+
+nav>a.brand-image {
+    position: absolute;
+    left: 0;
+    margin-left: 1rem;
+}
+
+nav>a:hover {
+    background-color:blue;
+    color: yellow;
+}
